@@ -1,0 +1,65 @@
+/* Acabado común para portada y fichas. Los selectores no afectan al resto del sitio. */
+:is(.prive-home-v2,.perfil-body){--prive-surface:#141719;--prive-border:#dfc28528;--prive-ink:#f2ede4;--prive-muted:#c6c4bc;--prive-contact:#dfc285;--prive-radius:14px}
+:is(.prive-home-v2,.perfil-body) .prive-ui-icon{display:block;width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:is(.prive-home-v2,.perfil-body) :focus-visible{outline:2px solid #f4dfb5;outline-offset:4px}
+/* Contacto uniforme en catálogo y ficha. */
+.prive-home-v2 .prive-card-actions .prive-btn-ws,
+.perfil-body #perfil-content-box .btn-accion-wpp,
+.perfil-body .btn-whatsapp-flotante{display:flex!important;align-items:center;justify-content:center;gap:9px;min-height:48px;background:linear-gradient(115deg,#eed7a5,#cfad6c)!important;color:#19160f!important;border:1px solid #f4dfb54d!important;border-radius:11px!important;font:600 14px/1.4 Montserrat,sans-serif!important;letter-spacing:0!important;text-transform:none!important;box-shadow:0 5px 16px #0002!important;text-decoration:none}
+.perfil-body .btn-whatsapp-flotante svg{fill:currentColor!important}
+.prive-home-v2 .prive-card-actions .prive-btn-ws .prive-ui-icon{width:19px;height:19px;flex-basis:19px}
+@media(hover:hover){.prive-home-v2 .prive-card-actions .prive-btn-ws:hover,.perfil-body .btn-accion-wpp:hover,.perfil-body .btn-whatsapp-flotante:hover{filter:brightness(1.07)}}
+/* Tarjetas: fotografía, nombre y acción, con menos bordes. */
+.prive-home-v2 .grid-perfiles .card{border-color:var(--prive-border)!important;border-radius:16px;background:linear-gradient(145deg,#1c1f21,#121516)!important;box-shadow:0 8px 24px #0002}
+.prive-home-v2 .prive-card-summary{padding:15px 13px 10px;color:var(--prive-ink);text-decoration:none}
+.prive-home-v2 .prive-card-summary h3{font-size:29px;line-height:1.1;margin-bottom:9px}
+.prive-home-v2 .prive-card-zone{font-size:14px;color:#d0d0c9;gap:5px}
+.prive-home-v2 .prive-card-mode{padding:0;border:0;border-radius:0;font-size:13px;line-height:1.5;color:#bdb8aa;margin-top:7px;min-height:20px}
+.prive-home-v2 .prive-barra-clasica{padding-inline:13px;border-top:0;min-height:43px}
+.prive-home-v2 .prive-barra-clasica .prive-voto-btn{font-size:13px!important;color:#d5c6a6!important;min-height:40px}
+.prive-home-v2 .prive-card-actions{padding:0 12px 12px}
+.prive-home-v2 .prive-card-actions .prive-card-profile-link{font-size:14px}
+.prive-home-v2 .prive-favorite-button{right:9px;top:9px;background:#10131399;border-color:#fff3}
+.prive-home-v2 .prive-showcase .story-item>span::after{content:none}
+.prive-home-v2 .prive-showcase .story-item>span>.prive-ui-icon{width:16px;height:16px;flex-basis:16px;color:#cdb882}
+.prive-home-v2 .prive-showcase .story-item>span>span{min-width:0;overflow-wrap:anywhere}
+.prive-home-v2 .prive-search-count,.prive-home-v2 .prive-layout-control{font-size:13px!important}
+.prive-home-v2 .prive-filters select{font-size:14px}
+.prive-home-v2 .prive-category-cards .prive-category-card{font-size:14px!important}
+.prive-home-v2 .prive-search-wrap{border-color:#b8ac905c;border-radius:14px}
+/* Cabecera y fondo coherentes con la portada. */
+body.perfil-body{margin:0;min-width:320px;background:#090b0c!important;background-image:none!important;color:var(--prive-ink)}
+.perfil-body .header-prive{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;max-width:1120px;min-height:120px;margin:0 auto;padding:12px 30px;background:#090b0c linear-gradient(90deg,#090b0c 30%,#090b0c99 62%,#090b0c22);background-image:linear-gradient(90deg,#090b0c 30%,#090b0c99 62%,#090b0c22),url('../img/prive-spa-home.webp');background-position:center,right center;background-size:cover;border-bottom:1px solid #dfc28528;border-radius:0 0 16px 16px}
+.perfil-body .header-left{display:none}
+.perfil-body .header-center{flex:1;display:flex;justify-content:flex-start;min-width:0}
+.perfil-body .header-logo-grande{width:205px!important;height:auto!important;max-height:none!important;display:block}
+.perfil-body .header-right{flex-shrink:0;gap:8px}
+.perfil-body .header-right :is(.btn-volver-sophisticated,#btn-idioma){display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:9px!important;border:1px solid #dfc28555!important;border-radius:11px!important;background:#090b0c99!important;color:#dfc285}
+/* Ampliar las fichas y reducir los contenedores anidados. */
+.perfil-body #perfil-content-box.perfil-container{width:calc(100% - 40px)!important;max-width:1080px!important;margin:32px auto!important;padding:0 0 100px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;gap:36px}
+.perfil-body #perfil-content-box .perfil-info{min-width:0;padding-top:8px}
+.perfil-body #perfil-content-box .perfil-titulo-seccion h2{font:600 clamp(40px,5vw,60px)/1.05 'Cormorant Garamond',Georgia,serif!important;letter-spacing:-.5px!important;color:#f4dfb5!important;margin:0 0 14px!important}
+.perfil-body #perfil-content-box .perfil-galeria-grid{padding:10px;gap:10px!important;margin:0!important;background:#121516;border:1px solid var(--prive-border);box-shadow:0 14px 35px #0003}
+.perfil-body #perfil-content-box .perfil-galeria-grid .foto-principal{height:auto!important;aspect-ratio:4/5;max-height:640px!important;object-fit:contain!important;border:0!important;border-radius:10px!important;background:#0d1011}
+.perfil-body #perfil-content-box .galeria-miniaturas{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px!important;padding:0!important;margin:0!important;overflow:visible!important}
+.perfil-body #perfil-content-box .galeria-miniaturas img{width:100%!important;min-width:0!important;height:auto!important;aspect-ratio:4/5;border:1px solid #dfc28530!important;border-radius:8px!important;opacity:.85;transform:none!important}
+.perfil-body #perfil-content-box .galeria-miniaturas img:hover{opacity:1}
+.perfil-body .prive-gallery-count{align-self:flex-end;color:#d8c49d;font:500 13px/1.5 Montserrat,sans-serif;padding:2px 5px}
+.perfil-body #perfil-content-box :is(.perfil-ubicacion,.perfil-modalidad){display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:0;background:none;border-radius:0;padding:3px 0;margin:0 0 10px;color:#c6c4bc;font:400 14px/1.5 Montserrat,sans-serif}
+.perfil-body #perfil-content-box :is(.perfil-ubicacion,.perfil-modalidad) strong{font-weight:500;color:#eee8dc}
+.perfil-body #perfil-content-box .perfil-descripcion{border:0;border-top:1px solid var(--prive-border);background:none;border-radius:0;padding:24px 0 0!important;margin-top:24px}
+.perfil-body #perfil-content-box .prive-description-text{font-size:16px!important;line-height:1.8!important;color:#deded6!important}
+.perfil-body #perfil-content-box .perfil-detalles{border:0;border-top:1px solid var(--prive-border);border-bottom:1px solid var(--prive-border);border-radius:0;background:none}
+.perfil-body #perfil-content-box .perfil-detalles .detalle-item{font-size:14px;padding:16px 0}
+.perfil-body #perfil-content-box .btn-accion-prive:not(.btn-accion-wpp){min-height:48px;border-radius:11px;font-size:14px;letter-spacing:0;text-transform:none}
+.perfil-body #perfil-content-box .btn-accion-prive .prive-ui-icon{fill:none;stroke:currentColor}
+.perfil-body #btnFavElement.activo .prive-ui-icon{fill:currentColor}
+.perfil-body #perfil-content-box .prive-voto-btn{min-height:44px;font-size:14px;background:transparent;border-color:#dfc28540}
+.perfil-body #perfil-content-box .prive-votado .prive-ui-icon{fill:currentColor}
+.perfil-body .prive-review-panel{margin-top:10px;border-color:var(--prive-border)!important;box-shadow:none}
+.perfil-body .btn-whatsapp-flotante{padding:12px 18px!important;border-radius:999px!important}
+@media(min-width:800px){.perfil-body #perfil-content-box{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.perfil-body #perfil-content-box .prive-review-panel{grid-column:1/-1}}
+@media(max-width:799px){.perfil-body #perfil-content-box{display:flex;flex-direction:column;gap:28px}.perfil-body #perfil-content-box .perfil-galeria-grid{position:relative;top:auto}.perfil-body #perfil-content-box .perfil-info{width:100%}}
+@media(max-width:600px){.perfil-body .header-prive{padding:10px 16px;min-height:108px}.perfil-body .header-logo-grande{width:180px!important}.perfil-body #perfil-content-box.perfil-container{width:calc(100% - 28px)!important;margin-top:20px!important}.perfil-body #perfil-content-box .perfil-descripcion{padding:22px 0 0!important}.perfil-body #perfil-content-box .prive-description-text{font-size:16px!important}.prive-home-v2 .prive-card-summary{padding:12px 10px 9px}.prive-home-v2 .prive-card-summary h3{font-size:26px}.prive-home-v2 .prive-card-zone{font-size:13px}.prive-home-v2 .prive-card-mode{font-size:12px}.prive-home-v2 .prive-card-actions{padding:0 9px 10px}.prive-home-v2 .prive-card-actions .prive-btn-ws{font-size:13px!important;gap:6px}.prive-home-v2 .prive-barra-clasica{padding-inline:10px}}
+@media(max-width:360px){.perfil-body .header-prive{gap:6px;padding-inline:12px}.perfil-body .header-logo-grande{width:157px!important}.perfil-body .header-right{gap:5px!important}.prive-home-v2 .prive-card-zone{font-size:12px}.prive-home-v2 .prive-card-summary h3{font-size:24px}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.prive-home-v2 .grid-perfiles .card{transition:border-color .2s,box-shadow .2s}.prive-home-v2 .grid-perfiles .card:hover{border-color:#dfc28570!important;box-shadow:0 10px 28px #0004}}
