@@ -32,3 +32,6 @@
 @media(max-width:600px){.prive-christmas{padding-top:92px;min-height:295px}.prive-christmas-art{top:77px}.prive-santa-flight{width:225px;height:63px;animation-name:priveSantaFlightMobile;animation-duration:12s}}
 @keyframes priveSantaFlightMobile{0%{transform:translateX(-235px) translateY(5px)}100%{transform:translateX(600px) translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){.prive-santa-flight{animation:none;transform:none;left:auto;right:10px;will-change:auto}.prive-deer{animation:none}}
+/* Los dibujos navideños conservan sus dimensiones y no usan el estilo de iconos. */
+.prive-home-v2 .prive-christmas .prive-christmas-tree{width:100%;height:96%;fill:none;stroke:none;stroke-width:1}
+.prive-home-v2 .prive-christmas .prive-santa-flight svg{width:100%;height:100%;fill:none;stroke:none;stroke-width:1}
