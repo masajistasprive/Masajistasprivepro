@@ -12,7 +12,7 @@ Object.assign(home2Text.es,{enter:'Ingresar'});Object.assign(home2Text.en,{enter
 let home2CatalogueOpen=true,home2InteractionVersion=0;
 const home2=id=>document.getElementById(id),home2T=()=>home2Text[idiomaActual]||home2Text.es;
 const home2Normalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('es').trim();
-function home2DisplayArea(value){return String(value||'').replace(/\b(?:CONGRESO|RECOLETA|TRIBUNALES|BALVANERA|MICROCENTRO|PUERTO MADERO)\b/g,v=>v.toLocaleLowerCase('es').replace(/(^| )\p{L}/gu,c=>c.toLocaleUpperCase('es')))}
+function home2DisplayArea(value){return String(value||'').replace(/\b(?:CONGRESO|RECOLETA|TRIBUNALES|BALVANERA|MICROCENTRO|PUERTO MADERO|VILLA BALLESTER)\b/g,v=>v.toLocaleLowerCase('es').replace(/(^| )\p{L}/gu,c=>c.toLocaleUpperCase('es')))}
 // Un perfil puede atender en más de un barrio: Congreso / Balvanera pertenece a ambos.
 function home2AreaParts(value){return String(value||'').split(/\s*(?:\/|,|;|·)\s*/).map(v=>v.trim()).filter(Boolean)}
 function home2AreaKeys(value){return [...new Set(home2AreaParts(value).map(home2Normalize))]}
@@ -39,7 +39,7 @@ function home2Options(){
  const t=home2T(),docs=documentosPerfiles.filter(d=>d.data().estado!=='pausado');
  for(const[id,key,label]of [['priveZona','zona',t.areas],['priveModalidad','modalidad',t.modes]]){
   const select=home2(id);if(!select)return;
-  const previous=select.value;const values=new Map();
+  const previous=select.value;const values=new Map(key==='zona'?[['villa ballester','Villa Ballester']]:[]);
   for(const d of docs){const m=d.data();for(const value of key==='zona'?home2AreaParts(m[key]):[String(m[key]||'').trim()]){if(!value)continue;const normalized=home2Normalize(value);if(!values.has(normalized))values.set(normalized,value)}}
   select.replaceChildren(new Option(label,''));
   for(const[value,display]of [...values].sort((a,b)=>a[1].localeCompare(b[1],'es'))){select.add(new Option(display,value))}
