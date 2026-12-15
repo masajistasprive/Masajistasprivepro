@@ -12,5 +12,6 @@ window.priveMiniaturas=Object.freeze({
   "https://res.cloudinary.com/kupju04k/image/upload/v1794587983/pksbb3hdx8dhshtxcsiu.jpg": "/img/miniaturas/f1ae4e67cce4703c81b34ea7.webp",
   "https://res.cloudinary.com/kupju04k/image/upload/v1794776713/hp7ygqnowd3vb6romabo.jpg": "/img/miniaturas/bacfa2e8a90efac4fbef1a28.webp",
   "https://res.cloudinary.com/kupju04k/image/upload/v1795191290/wlbzlw2m5x8v31px3og1.jpg": "/img/miniaturas/87a7910e9925f994626c0b3e.webp",
-  "https://res.cloudinary.com/kupju04k/image/upload/v1795191446/kkcxofebdg2i7qi4rsvw.jpg": "/img/miniaturas/a6c7e0184eaa51f61579cdcd.webp"
+  "https://res.cloudinary.com/kupju04k/image/upload/v1795191446/kkcxofebdg2i7qi4rsvw.jpg": "/img/miniaturas/a6c7e0184eaa51f61579cdcd.webp",
+  "https://res.cloudinary.com/kupju04k/image/upload/v1797360349/xjgoifd2v6ewfxhzzoth.jpg": "/img/miniaturas/abbbb2958d4c93bf9fd02d3e.webp"
 });
