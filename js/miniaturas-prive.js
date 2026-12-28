@@ -9,7 +9,6 @@ window.priveMiniaturas=Object.freeze({
   "https://res.cloudinary.com/kupju04k/image/upload/v1791942468/wxb304lzsqv6odjlojll.jpg": "/img/miniaturas/273bf59f1873eff4c61d06c5.webp",
   "https://res.cloudinary.com/kupju04k/image/upload/v1794348385/vdrsluzpsmjpe2hqvdr1.jpg": "/img/miniaturas/74fab97f1346794c2be55286.webp",
   "https://res.cloudinary.com/kupju04k/image/upload/v1794348510/xdhhiwztcuiszq0rwfmm.jpg": "/img/miniaturas/c1ef4969bd9939d856e1cad2.webp",
-  "https://res.cloudinary.com/kupju04k/image/upload/v1794587983/pksbb3hdx8dhshtxcsiu.jpg": "/img/miniaturas/f1ae4e67cce4703c81b34ea7.webp",
   "https://res.cloudinary.com/kupju04k/image/upload/v1794776713/hp7ygqnowd3vb6romabo.jpg": "/img/miniaturas/bacfa2e8a90efac4fbef1a28.webp",
   "https://res.cloudinary.com/kupju04k/image/upload/v1795191290/wlbzlw2m5x8v31px3og1.jpg": "/img/miniaturas/87a7910e9925f994626c0b3e.webp",
   "https://res.cloudinary.com/kupju04k/image/upload/v1795191446/kkcxofebdg2i7qi4rsvw.jpg": "/img/miniaturas/a6c7e0184eaa51f61579cdcd.webp",
